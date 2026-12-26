@@ -1,0 +1,10 @@
+name: ara4537
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Cooperative Games Chronicler — cooperative games chronicler with timeline, milestones, notes and retrospective (ARA 4537, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4537:
+    main: src/main.cr
